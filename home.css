@@ -1384,3 +1384,31 @@
         font-size: clamp(1.6rem, 6vw, 2.4rem);
     }
 }
+/* ===== MÒBIL: categories a dues columnes, targetes compactes (totes dues temàtiques) ===== */
+@media (max-width: 640px) {
+    .cats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        gap: 12px;
+        padding: 0;
+    }
+    .cat-card {
+        aspect-ratio: auto;
+        padding: 22px 12px;
+    }
+    .cat-card-wide {
+        grid-column: span 1;
+    }
+    .cat-img-wrap {
+        width: 96px;
+        height: 96px;
+        padding: 12px;
+        margin-bottom: 14px;
+    }
+    .cat-card-name {
+        font-size: 1rem;
+    }
+    .cat-card-count {
+        font-size: 0.78rem;
+    }
+}
