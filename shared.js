@@ -51,7 +51,7 @@ const translations = {
     // Product Card
     product_in_stock: "En estoc",
     product_out_stock: "Esgotat",
-    product_add: "Afegir 🛒",
+    product_add: "Afegir",
     product_format: "Format:",
     product_flavors: "sabors disponibles",
 
@@ -62,7 +62,7 @@ const translations = {
 
     // Cart
     cart_title: "El teu carret",
-    cart_empty: "El teu carret és buit 🛒",
+    cart_empty: "El teu carret és buit",
     cart_subtotal: "Subtotal",
     cart_discount: "Descompte",
     cart_total: "Total",
@@ -99,7 +99,7 @@ const translations = {
     footer_privacy: "Política de privacitat",
     footer_terms: "Condicions de venda, enviaments i devolucions",
     footer_cookies: "Política de cookies",
-    footer_copyright: "©️ 2026 NL VIP Nutrition Andorra",
+    footer_copyright: "©2026 NL VIP Nutrition Andorra",
 
     // Misc
     loading: "Carregant...",
@@ -218,7 +218,7 @@ const translations = {
     about_brands_title_1: "Les millors",
     about_brands_title_2: "marques del món",
     about_brands_sub: "Treballem directament amb les marques més reconegudes del mercat internacional",
-    about_contact_tag: "📍 Contacte",
+    about_contact_tag: "Contacte",
     about_contact_title_1: "Vine a",
     about_contact_title_2: "visitar-nos",
     about_contact_sub: "Estem a Andorra esperant-te. Vine a la botiga o escriu-nos per WhatsApp.",
@@ -232,14 +232,14 @@ const translations = {
     assessoria_hero_title_1: "Assessorament",
     assessoria_hero_title_2: "personalitzat",
     assessoria_hero_sub: "T'oferim un assessorament integral per assolir els teus objectius fitness. Els nostres resultats parlen sols.",
-    assessoria_services_tag: "💪 Els nostres serveis",
-    assessoria_trainer_tag: "🏋️ Entrenador Personal Online",
+    assessoria_services_tag: "Els nostres serveis",
+    assessoria_trainer_tag: "Entrenador Personal Online",
     assessoria_trainer_name: "NACHO LOSTAO",
     assessoria_trainer_quote: '"Transforma el teu físic i la teva ment amb un entrenador real que t\'entén."',
     assessoria_before: "ABANS",
     assessoria_after: "DESPRÉS",
     assessoria_transf_title_1: "La transformació real",
-    assessoria_transf_title_2: "de Nacho Lostao 💪",
+    assessoria_transf_title_2: "de Nacho Lostao",
     assessoria_transf_p1: "Sóc en <strong>Nacho</strong>, entrenador personal online especialitzat en <strong>transformació física i mental</strong>.",
     assessoria_transf_p2: "Jo també hi vaig ser, sense motivació i sense rumb. Fins que vaig entendre que el veritable canvi comença primer en la ment. Vaig transformar el meu cos, els meus hàbits i la meva forma de viure. I ara, em dedico a acompanyar els meus clients —i especialment a <strong>dones</strong>— a perdre greix, definir i tonificar el seu cos, de manera personalitzada, per aconseguir els seus objectius i sentir-se bé físicament i mentalment.",
     assessoria_transf_p3: "Només mètode, constància i resultats reals.",
@@ -251,11 +251,11 @@ const translations = {
     assessoria_inc4: '<strong style="color:var(--white);">Seguiment setmanal</strong> per WhatsApp i revisions 1:1.',
     assessoria_inc5: '<strong style="color:var(--white);">Ajustos constants</strong> segons els teus progressos i necessitats.',
     assessoria_inc6: '<strong style="color:var(--white);">Suport durant tot el procés.</strong> L\'acompanyament i la motivació són claus per aconseguir els teus objectius.',
-    assessoria_cta_tag: "🚀 ¡Es tu momento!",
+    assessoria_cta_tag: "¡Es tu momento!",
     assessoria_cta_title: "COMENÇA EL TEU CANVI ARA",
     assessoria_cta_desc: "Comença a sentir-te millor amb tu mateix, amb més energia i més fort física i mentalment. És el TEU moment.",
     assessoria_cta_btn: "RESERVA LA TEVA TRUCADA",
-    assessoria_results_tag: "🏆 Resultats reals",
+    assessoria_results_tag: "Resultats reals",
     assessoria_results_title_1: "Transforma el teu cos",
     assessoria_results_title_2: "amb professionals",
     assessoria_test1: '"En 3 mesos he canviat la meva forma de viure. Més energia, més confiança i un cos que mai hagués pensat."',
@@ -264,7 +264,7 @@ const translations = {
     assessoria_test2_author: "Maria, sòcia de NLVIP CLUB",
     assessoria_test3: '"Vaig començar sense saber res de fitness. Ara no puc imaginar la meva vida sense entrenar."',
     assessoria_test3_author: "Leticia, sòcia de NLVIP CLUB",
-    assessoria_serv_tag: "✨ Els nostres serveis",
+    assessoria_serv_tag: "Els nostres serveis",
     assessoria_serv_title_1: "Tria el servei",
     assessoria_serv_title_2: "que necessites",
     assessoria_serv_sub: "T'oferim serveis integrals per assolir els teus objectius fitness. Tot el que necessites en un sol lloc.",
@@ -286,7 +286,7 @@ const translations = {
     assessoria_serv2_li4: "✓ Sessions de 60 minuts",
     assessoria_serv2_li5: "✓ Professionals altament qualificats",
     assessoria_serv2_li6: "✓ Flexibilitat d'horaris",
-    assessoria_serv2_price_title: "💰 Tarifes a domicili",
+    assessoria_serv2_price_title: "Tarifes a domicili",
     assessoria_serv3_title: "Chef a Domicili",
     assessoria_serv3_desc: "Menja saludable sense esforç.",
     assessoria_serv3_li1: "✓ Menú setmanal personalitzat",
@@ -307,7 +307,7 @@ const translations = {
     machines_stat2_label: "Dies de lliurament",
     machines_stat3_label: "A mida",
     machines_stat4_label: "Pressupost en 24h",
-    machines_process_tag: "⚙️ Com treballem",
+    machines_process_tag: "Com treballem",
     machines_process_title_1: "El nostre",
     machines_process_title_2: "procés",
     machines_step1_title: "Ens escrius",
@@ -316,10 +316,10 @@ const translations = {
     machines_step2_desc: "T'enviem un pressupost adaptat a les teves necessitats amb la distribució de l'equipament. No et preocupis si no saps quines màquines triar; t'assessorem i seleccionem les millors opcions.",
     machines_step3_title: "Muntatge en 10-12 dies",
     machines_step3_desc: "Un cop confirmat, en 10 a 12 dies hàbils tindràs les màquines instal·lades i llestes per usar. Ens ocupem de transport, duanes, muntatge i ajustos, deixant-ho tot preparat al teu espai.",
-    machines_products_tag: "💪 Màquines i material",
+    machines_products_tag: "Màquines i material",
     machines_products_title_1: "Què",
     machines_products_title_2: "venem",
-    machines_gallery_tag: "📸 Galeria",
+    machines_gallery_tag: "Galeria",
     machines_gallery_title_1: "Muntatges",
     machines_gallery_title_2: "reals",
     machines_gallery_sub: "Aquí tens una galeria d'imatges reals amb algunes de les màquines que oferim i diversos gimnassos que ja hem muntat.",
@@ -332,7 +332,7 @@ const translations = {
     assessoria_bottom_desc: "Contacta'ns ara i comença la teva transformació. Els nostres professionals t'esperen.",
 
     // Products page
-    products_wa_notice: "💬 Tenim molts més productes dels que apareixen a la web. Escriu-nos per WhatsApp →",
+    products_wa_notice: "Tenim molts més productes dels que apareixen a la web. Escriu-nos per WhatsApp →",
     products_hero_title_1: "Catàleg de",
     products_hero_title_2: "productes",
     products_hero_sub: "Més de 500 productes de les millors marques del mercat. Filtra per categoria i troba el que necessites.",
@@ -381,7 +381,7 @@ const translations = {
 
     product_in_stock: "En stock",
     product_out_stock: "Agotado",
-    product_add: "Añadir 🛒",
+    product_add: "Añadir",
     product_format: "Formato:",
     product_flavors: "sabores disponibles",
 
@@ -390,7 +390,7 @@ const translations = {
     modal_contact_wa: "Contactar por WhatsApp",
 
     cart_title: "Tu carrito",
-    cart_empty: "Tu carrito está vacío 🛒",
+    cart_empty: "Tu carrito está vacío",
     cart_subtotal: "Subtotal",
     cart_discount: "Descuento",
     cart_total: "Total",
@@ -424,7 +424,7 @@ const translations = {
     footer_privacy: "Política de privacidad",
     footer_terms: "Condiciones de venta, envíos y devoluciones",
     footer_cookies: "Política de cookies",
-    footer_copyright: "©️ 2026 NL VIP Nutrition Andorra",
+    footer_copyright: "©2026 NL VIP Nutrition Andorra",
 
     loading: "Cargando...",
     error: "Error",
@@ -539,7 +539,7 @@ const translations = {
     about_brands_title_1: "Las mejores",
     about_brands_title_2: "marcas del mundo",
     about_brands_sub: "Trabajamos directamente con las marcas más reconocidas del mercado internacional",
-    about_contact_tag: "📍 Contacto",
+    about_contact_tag: "Contacto",
     about_contact_title_1: "Ven a",
     about_contact_title_2: "visitarnos",
     about_contact_sub: "Estamos en Andorra esperándote. Ven a la tienda o escríbenos por WhatsApp.",
@@ -553,14 +553,14 @@ const translations = {
     assessoria_hero_title_1: "Asesoramiento",
     assessoria_hero_title_2: "personalizado",
     assessoria_hero_sub: "Te ofrecemos un asesoramiento integral para alcanzar tus objetivos fitness. Nuestros resultados hablan solos.",
-    assessoria_services_tag: "💪 Nuestros servicios",
-    assessoria_trainer_tag: "🏋️ Entrenador Personal Online",
+    assessoria_services_tag: "Nuestros servicios",
+    assessoria_trainer_tag: "Entrenador Personal Online",
     assessoria_trainer_name: "NACHO LOSTAO",
     assessoria_trainer_quote: '"Transforma tu físico y tu mente con un entrenador real que te entiende."',
     assessoria_before: "ANTES",
     assessoria_after: "DESPUÉS",
     assessoria_transf_title_1: "La transformación real",
-    assessoria_transf_title_2: "de Nacho Lostao 💪",
+    assessoria_transf_title_2: "de Nacho Lostao",
     assessoria_transf_p1: "Soy <strong>Nacho</strong>, entrenador personal online especializado en <strong>transformación física y mental</strong>.",
     assessoria_transf_p2: "Yo también estuve ahí, sin motivación y sin rumbo. Hasta que entendí que el verdadero cambio empieza primero en la mente. Transformé mi cuerpo, mis hábitos y mi forma de vivir. Y ahora, me dedico a acompañar a mis clientes —y especialmente a <strong>mujeres</strong>— a perder grasa, definir y tonificar su cuerpo, de forma personalizada, para conseguir sus objetivos y sentirse bien física y mentalmente.",
     assessoria_transf_p3: "Solo método, constancia y resultados reales.",
@@ -572,11 +572,11 @@ const translations = {
     assessoria_inc4: '<strong style="color:var(--white);">Seguimiento semanal</strong> por WhatsApp y revisiones 1:1.',
     assessoria_inc5: '<strong style="color:var(--white);">Ajustes constantes</strong> según tus progresos y necesidades.',
     assessoria_inc6: '<strong style="color:var(--white);">Apoyo durante todo el proceso.</strong> El acompañamiento y la motivación son claves para conseguir tus objetivos.',
-    assessoria_cta_tag: "🚀 ¡Es tu momento!",
+    assessoria_cta_tag: "¡Es tu momento!",
     assessoria_cta_title: "EMPIEZA TU CAMBIO AHORA",
     assessoria_cta_desc: "Empieza a sentirte mejor contigo mismo, con más energía y más fuerte física y mentalmente. Es tu momento.",
     assessoria_cta_btn: "RESERVA TU LLAMADA",
-    assessoria_results_tag: "🏆 Resultados reales",
+    assessoria_results_tag: "Resultados reales",
     assessoria_results_title_1: "Transforma tu cuerpo",
     assessoria_results_title_2: "con profesionales",
     assessoria_test1: '"En 3 meses he cambiado mi forma de vivir. Más energía, más confianza y un cuerpo que nunca habría pensado."',
@@ -585,7 +585,7 @@ const translations = {
     assessoria_test2_author: "Maria, socia de NLVIP CLUB",
     assessoria_test3: '"Empecé sin saber nada de fitness. Ahora no puedo imaginar mi vida sin entrenar."',
     assessoria_test3_author: "Leticia, socia de NLVIP CLUB",
-    assessoria_serv_tag: "✨ Nuestros servicios",
+    assessoria_serv_tag: "Nuestros servicios",
     assessoria_serv_title_1: "Elige el servicio",
     assessoria_serv_title_2: "que necesitas",
     assessoria_serv_sub: "Te ofrecemos servicios integrales para alcanzar tus objetivos fitness. Todo lo que necesitas en un solo lugar.",
@@ -607,7 +607,7 @@ const translations = {
     assessoria_serv2_li4: "✓ Sesiones de 60 minutos",
     assessoria_serv2_li5: "✓ Profesionales altamente cualificados",
     assessoria_serv2_li6: "✓ Flexibilidad de horarios",
-    assessoria_serv2_price_title: "💰 Tarifas a domicilio",
+    assessoria_serv2_price_title: "Tarifas a domicilio",
     assessoria_serv3_title: "Chef a Domicilio",
     assessoria_serv3_desc: "Come saludable sin esfuerzo.",
     assessoria_serv3_li1: "✓ Menú semanal personalizado",
@@ -628,7 +628,7 @@ const translations = {
     machines_stat2_label: "Días de entrega",
     machines_stat3_label: "A medida",
     machines_stat4_label: "Presupuesto en 24h",
-    machines_process_tag: "⚙️ Cómo trabajamos",
+    machines_process_tag: "Cómo trabajamos",
     machines_process_title_1: "Nuestro",
     machines_process_title_2: "proceso",
     machines_step1_title: "Nos escribes",
@@ -637,10 +637,10 @@ const translations = {
     machines_step2_desc: "Te enviamos un presupuesto adaptado a tus necesidades con la distribución del equipamiento. No te preocupes si no sabes qué máquinas elegir; te asesoramos y seleccionamos las mejores opciones.",
     machines_step3_title: "Montaje en 10-12 días",
     machines_step3_desc: "Una vez confirmado, en 10 a 12 días hábiles tendrás las máquinas instaladas y listas para usar. Nos ocupamos del transporte, aduanas, montaje y ajustes, dejándolo todo preparado en tu espacio.",
-    machines_products_tag: "💪 Máquinas y material",
+    machines_products_tag: "Máquinas y material",
     machines_products_title_1: "Qué",
     machines_products_title_2: "vendemos",
-    machines_gallery_tag: "📸 Galería",
+    machines_gallery_tag: "Galería",
     machines_gallery_title_1: "Montajes",
     machines_gallery_title_2: "reales",
     machines_gallery_sub: "Aquí tienes una galería de imágenes reales con algunas de las máquinas que ofrecemos y varios gimnasios que ya hemos montado.",
@@ -653,7 +653,7 @@ const translations = {
     assessoria_bottom_desc: "Contáctanos ahora y empieza tu transformación. Nuestros profesionales te esperan.",
 
     // Products page
-    products_wa_notice: "💬 Tenemos muchos más productos de los que aparecen en la web. Escríbenos por WhatsApp →",
+    products_wa_notice: "Tenemos muchos más productos de los que aparecen en la web. Escríbenos por WhatsApp →",
     products_hero_title_1: "Catálogo de",
     products_hero_title_2: "productos",
     products_hero_sub: "Más de 500 productos de las mejores marcas del mercado. Filtra por categoría y encuentra lo que necesitas.",
@@ -701,7 +701,7 @@ const translations = {
 
     product_in_stock: "En stock",
     product_out_stock: "Épuisé",
-    product_add: "Ajouter 🛒",
+    product_add: "Ajouter",
     product_format: "Format:",
     product_flavors: "saveurs disponibles",
 
@@ -710,7 +710,7 @@ const translations = {
     modal_contact_wa: "Contacter par WhatsApp",
 
     cart_title: "Votre panier",
-    cart_empty: "Votre panier est vide 🛒",
+    cart_empty: "Votre panier est vide",
     cart_subtotal: "Sous-total",
     cart_discount: "Remise",
     cart_total: "Total",
@@ -744,7 +744,7 @@ const translations = {
     footer_privacy: "Politique de confidentialité",
     footer_terms: "Conditions de vente, livraisons et retours",
     footer_cookies: "Politique de cookies",
-    footer_copyright: "©️ 2026 NL VIP Nutrition Andorra",
+    footer_copyright: "©2026 NL VIP Nutrition Andorra",
 
     loading: "Chargement...",
     error: "Erreur",
@@ -859,7 +859,7 @@ const translations = {
     about_brands_title_1: "Les meilleures",
     about_brands_title_2: "marques du monde",
     about_brands_sub: "Nous travaillons directement avec les marques les plus reconnues du marché international",
-    about_contact_tag: "📍 Contact",
+    about_contact_tag: "Contact",
     about_contact_title_1: "Venez",
     about_contact_title_2: "nous rendre visite",
     about_contact_sub: "Nous sommes en Andorre et vous attendons. Venez à la boutique ou écrivez-nous sur WhatsApp.",
@@ -873,14 +873,14 @@ const translations = {
     assessoria_hero_title_1: "Accompagnement",
     assessoria_hero_title_2: "personnalisé",
     assessoria_hero_sub: "Nous vous offrons un accompagnement complet pour atteindre vos objectifs fitness. Nos résultats parlent d'eux-mêmes.",
-    assessoria_services_tag: "💪 Nos services",
-    assessoria_trainer_tag: "🏋️ Coach Personnel en Ligne",
+    assessoria_services_tag: "Nos services",
+    assessoria_trainer_tag: "Coach Personnel en Ligne",
     assessoria_trainer_name: "NACHO LOSTAO",
     assessoria_trainer_quote: '"Transformez votre physique et votre esprit avec un vrai coach qui vous comprend."',
     assessoria_before: "AVANT",
     assessoria_after: "APRÈS",
     assessoria_transf_title_1: "La vraie transformation",
-    assessoria_transf_title_2: "de Nacho Lostao 💪",
+    assessoria_transf_title_2: "de Nacho Lostao",
     assessoria_transf_p1: "Je suis <strong>Nacho</strong>, coach personnel en ligne spécialisé dans la <strong>transformation physique et mentale</strong>.",
     assessoria_transf_p2: "J'y étais aussi, sans motivation et sans direction. Jusqu'à ce que je comprenne que le vrai changement commence dans la tête. J'ai transformé mon corps, mes habitudes et ma façon de vivre. Maintenant je me consacre à accompagner mes clients — et surtout les <strong>femmes</strong> — à perdre de la graisse, définir et tonifier leur corps, de manière personnalisée.",
     assessoria_transf_p3: "Seulement méthode, constance et vrais résultats.",
@@ -892,11 +892,11 @@ const translations = {
     assessoria_inc4: '<strong style="color:var(--white);">Suivi hebdomadaire</strong> par WhatsApp et révisions 1:1.',
     assessoria_inc5: '<strong style="color:var(--white);">Ajustements constants</strong> selon vos progrès et besoins.',
     assessoria_inc6: '<strong style="color:var(--white);">Soutien tout au long du processus.</strong> L\'accompagnement et la motivation sont essentiels pour atteindre vos objectifs.',
-    assessoria_cta_tag: "🚀 C'est votre moment !",
+    assessoria_cta_tag: "C'est votre moment !",
     assessoria_cta_title: "COMMENCEZ VOTRE CHANGEMENT MAINTENANT",
     assessoria_cta_desc: "Commencez à vous sentir mieux, avec plus d'énergie et plus fort physiquement et mentalement. C'est votre moment.",
     assessoria_cta_btn: "RÉSERVEZ VOTRE APPEL",
-    assessoria_results_tag: "🏆 Vrais résultats",
+    assessoria_results_tag: "Vrais résultats",
     assessoria_results_title_1: "Transformez votre corps",
     assessoria_results_title_2: "avec des professionnels",
     assessoria_test1: '"En 3 mois j\'ai changé ma façon de vivre. Plus d\'énergie, plus de confiance et un corps que je n\'aurais jamais pensé possible."',
@@ -905,7 +905,7 @@ const translations = {
     assessoria_test2_author: "Maria, membre du NLVIP CLUB",
     assessoria_test3: '"J\'ai commencé sans rien savoir du fitness. Maintenant je ne peux pas imaginer ma vie sans m\'entraîner."',
     assessoria_test3_author: "Leticia, membre du NLVIP CLUB",
-    assessoria_serv_tag: "✨ Nos services",
+    assessoria_serv_tag: "Nos services",
     assessoria_serv_title_1: "Choisissez le service",
     assessoria_serv_title_2: "dont vous avez besoin",
     assessoria_serv_sub: "Nous offrons des services intégraux pour atteindre vos objectifs fitness. Tout ce dont vous avez besoin en un seul endroit.",
@@ -927,7 +927,7 @@ const translations = {
     assessoria_serv2_li4: "✓ Séances de 60 minutes",
     assessoria_serv2_li5: "✓ Professionnels hautement qualifiés",
     assessoria_serv2_li6: "✓ Flexibilité des horaires",
-    assessoria_serv2_price_title: "💰 Tarifs à domicile",
+    assessoria_serv2_price_title: "Tarifs à domicile",
     assessoria_serv3_title: "Chef à Domicile",
     assessoria_serv3_desc: "Mangez sainement sans effort.",
     assessoria_serv3_li1: "✓ Menu hebdomadaire personnalisé",
@@ -948,7 +948,7 @@ const translations = {
     machines_stat2_label: "Jours de livraison",
     machines_stat3_label: "Sur mesure",
     machines_stat4_label: "Devis en 24h",
-    machines_process_tag: "⚙️ Comment on travaille",
+    machines_process_tag: "Comment on travaille",
     machines_process_title_1: "Notre",
     machines_process_title_2: "processus",
     machines_step1_title: "Vous nous écrivez",
@@ -957,10 +957,10 @@ const translations = {
     machines_step2_desc: "On vous envoie un devis adapté à vos besoins avec la disposition de l'équipement. Ne vous inquiétez pas si vous ne savez pas quelles machines choisir.",
     machines_step3_title: "Montage en 10-12 jours",
     machines_step3_desc: "Une fois confirmé, en 10 à 12 jours ouvrables vous aurez les machines installées et prêtes à utiliser. On s'occupe du transport, des douanes, du montage et des réglages.",
-    machines_products_tag: "💪 Machines et matériel",
+    machines_products_tag: "Machines et matériel",
     machines_products_title_1: "Ce que",
     machines_products_title_2: "nous vendons",
-    machines_gallery_tag: "📸 Galerie",
+    machines_gallery_tag: "Galerie",
     machines_gallery_title_1: "Montages",
     machines_gallery_title_2: "réels",
     machines_gallery_sub: "Voici une galerie d'images réelles avec certaines des machines que nous proposons et plusieurs salles que nous avons déjà montées.",
@@ -973,7 +973,7 @@ const translations = {
     assessoria_bottom_desc: "Contactez-nous maintenant et commencez votre transformation. Nos professionnels vous attendent.",
 
     // Products page
-    products_wa_notice: "💬 Nous avons beaucoup plus de produits que ce qui apparaît sur le site. Écrivez-nous sur WhatsApp →",
+    products_wa_notice: "Nous avons beaucoup plus de produits que ce qui apparaît sur le site. Écrivez-nous sur WhatsApp →",
     products_hero_title_1: "Catalogue de",
     products_hero_title_2: "produits",
     products_hero_sub: "Plus de 500 produits des meilleures marques du marché. Filtrez par catégorie et trouvez ce dont vous avez besoin.",
@@ -1021,7 +1021,7 @@ const translations = {
 
     product_in_stock: "In stock",
     product_out_stock: "Out of stock",
-    product_add: "Add 🛒",
+    product_add: "Add",
     product_format: "Format:",
     product_flavors: "flavors available",
 
@@ -1030,7 +1030,7 @@ const translations = {
     modal_contact_wa: "Contact on WhatsApp",
 
     cart_title: "Your cart",
-    cart_empty: "Your cart is empty 🛒",
+    cart_empty: "Your cart is empty",
     cart_subtotal: "Subtotal",
     cart_discount: "Discount",
     cart_total: "Total",
@@ -1064,7 +1064,7 @@ const translations = {
     footer_privacy: "Privacy policy",
     footer_terms: "Terms of sale, shipping and returns",
     footer_cookies: "Cookie policy",
-    footer_copyright: "©️ 2026 NL VIP Nutrition Andorra",
+    footer_copyright: "©2026 NL VIP Nutrition Andorra",
 
     loading: "Loading...",
     error: "Error",
@@ -1179,7 +1179,7 @@ const translations = {
     about_brands_title_1: "The best",
     about_brands_title_2: "brands in the world",
     about_brands_sub: "We work directly with the most recognised brands on the international market",
-    about_contact_tag: "📍 Contact",
+    about_contact_tag: "Contact",
     about_contact_title_1: "Come",
     about_contact_title_2: "visit us",
     about_contact_sub: "We are in Andorra waiting for you. Come to the store or message us on WhatsApp.",
@@ -1193,14 +1193,14 @@ const translations = {
     assessoria_hero_title_1: "Personalised",
     assessoria_hero_title_2: "coaching",
     assessoria_hero_sub: "We offer comprehensive coaching to help you reach your fitness goals. Our results speak for themselves.",
-    assessoria_services_tag: "💪 Our services",
-    assessoria_trainer_tag: "🏋️ Online Personal Trainer",
+    assessoria_services_tag: "Our services",
+    assessoria_trainer_tag: "Online Personal Trainer",
     assessoria_trainer_name: "NACHO LOSTAO",
     assessoria_trainer_quote: '"Transform your body and mind with a real trainer who understands you."',
     assessoria_before: "BEFORE",
     assessoria_after: "AFTER",
     assessoria_transf_title_1: "The real transformation",
-    assessoria_transf_title_2: "of Nacho Lostao 💪",
+    assessoria_transf_title_2: "of Nacho Lostao",
     assessoria_transf_p1: "I am <strong>Nacho</strong>, an online personal trainer specialised in <strong>physical and mental transformation</strong>.",
     assessoria_transf_p2: "I was there too, without motivation and without direction. Until I understood that real change starts in the mind. I transformed my body, habits and way of living. Now I dedicate myself to helping my clients — especially <strong>women</strong> — lose fat, define and tone their bodies, in a personalised way.",
     assessoria_transf_p3: "Just method, consistency and real results.",
@@ -1212,11 +1212,11 @@ const translations = {
     assessoria_inc4: '<strong style="color:var(--white);">Weekly follow-up</strong> via WhatsApp and 1:1 reviews.',
     assessoria_inc5: '<strong style="color:var(--white);">Constant adjustments</strong> based on your progress and needs.',
     assessoria_inc6: '<strong style="color:var(--white);">Support throughout the whole process.</strong> Accompaniment and motivation are key to achieving your goals.',
-    assessoria_cta_tag: "🚀 It's your moment!",
+    assessoria_cta_tag: "It's your moment!",
     assessoria_cta_title: "START YOUR CHANGE NOW",
     assessoria_cta_desc: "Start feeling better about yourself, with more energy and stronger physically and mentally. It's your moment.",
     assessoria_cta_btn: "BOOK YOUR CALL",
-    assessoria_results_tag: "🏆 Real results",
+    assessoria_results_tag: "Real results",
     assessoria_results_title_1: "Transform your body",
     assessoria_results_title_2: "with professionals",
     assessoria_test1: '"In 3 months I changed my way of living. More energy, more confidence and a body I never thought possible."',
@@ -1225,7 +1225,7 @@ const translations = {
     assessoria_test2_author: "Maria, NLVIP CLUB member",
     assessoria_test3: '"I started knowing nothing about fitness. Now I can\'t imagine my life without training."',
     assessoria_test3_author: "Leticia, NLVIP CLUB member",
-    assessoria_serv_tag: "✨ Our services",
+    assessoria_serv_tag: "Our services",
     assessoria_serv_title_1: "Choose the service",
     assessoria_serv_title_2: "you need",
     assessoria_serv_sub: "We offer comprehensive services to achieve your fitness goals. Everything you need in one place.",
@@ -1247,7 +1247,7 @@ const translations = {
     assessoria_serv2_li4: "✓ 60-minute sessions",
     assessoria_serv2_li5: "✓ Highly qualified professionals",
     assessoria_serv2_li6: "✓ Flexible scheduling",
-    assessoria_serv2_price_title: "💰 Home visit rates",
+    assessoria_serv2_price_title: "Home visit rates",
     assessoria_serv3_title: "Home Chef",
     assessoria_serv3_desc: "Eat healthily without effort.",
     assessoria_serv3_li1: "✓ Personalised weekly menu",
@@ -1268,7 +1268,7 @@ const translations = {
     machines_stat2_label: "Delivery days",
     machines_stat3_label: "Custom made",
     machines_stat4_label: "Quote in 24h",
-    machines_process_tag: "⚙️ How we work",
+    machines_process_tag: "How we work",
     machines_process_title_1: "Our",
     machines_process_title_2: "process",
     machines_step1_title: "You contact us",
@@ -1277,10 +1277,10 @@ const translations = {
     machines_step2_desc: "We send you a quote tailored to your needs with the equipment layout. Don't worry if you don't know which machines to choose — we advise and select the best options for you.",
     machines_step3_title: "Installation in 10-12 days",
     machines_step3_desc: "Once confirmed, in 10-12 working days your machines will be installed and ready to use. We handle transport, customs, installation and adjustments, leaving everything ready in your space.",
-    machines_products_tag: "💪 Machines & equipment",
+    machines_products_tag: "Machines & equipment",
     machines_products_title_1: "What we",
     machines_products_title_2: "sell",
-    machines_gallery_tag: "📸 Gallery",
+    machines_gallery_tag: "Gallery",
     machines_gallery_title_1: "Real",
     machines_gallery_title_2: "installations",
     machines_gallery_sub: "Here is a gallery of real images with some of the machines we offer and various gyms we have already built.",
@@ -1293,7 +1293,7 @@ const translations = {
     assessoria_bottom_desc: "Contact us now and start your transformation. Our professionals are waiting for you.",
 
     // Products page
-    products_wa_notice: "💬 We have many more products than what appears on the website. Message us on WhatsApp →",
+    products_wa_notice: "We have many more products than what appears on the website. Message us on WhatsApp →",
     products_hero_title_1: "Product",
     products_hero_title_2: "catalogue",
     products_hero_sub: "Over 500 products from the best brands on the market. Filter by category and find what you need.",
@@ -1459,7 +1459,7 @@ function renderCard(p) {
     Math.max(...variantPrices) - Math.min(...variantPrices) > 0.001;
   const displayPrice = hasPriceVariance ? Math.max(...variantPrices) : p.price;
   const priceStr = displayPrice != null ? `${displayPrice.toFixed(2).replace(".", ",")} €` : "";
-  const promoBadge = hasPriceVariance ? `<span class="badge-promo">🔥 Oferta en algun sabor</span>` : "";
+  const promoBadge = hasPriceVariance ? `<span class="badge-promo">Oferta en algun sabor</span>` : "";
 
   const flavorText = hasFlavors
     ? `<div class="product-flavor" style="color:var(--text-2);font-size:0.85rem;">${p.allFlavors.length} sabors disponibles</div>`
@@ -1471,14 +1471,14 @@ function renderCard(p) {
     ? escHtml(p.name)
     : `${escHtml(p.name)}${p.flavor ? " – " + escHtml(p.flavor) : ""}`;
 
-  const packBadge = p.isPack ? `<span class="badge-pack">✨ Pack</span>` : '';
+  const packBadge = p.isPack ? `<span class="badge-pack">Pack</span>` : '';
   const cardClass = p.isPack ? 'product-card is-pack' : 'product-card';
   const cardFooter = p.isPack
-    ? `<a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! M'interessa el " + p.name)}" class="btn-wa-full" target="_blank" onclick="event.stopPropagation()" aria-label="Demanar ${productName} per WhatsApp">💬 Demanar per WhatsApp</a>`
+    ? `<a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! M'interessa el " + p.name)}" class="btn-wa-full" target="_blank" onclick="event.stopPropagation()" aria-label="Demanar ${productName} per WhatsApp">Demanar per WhatsApp</a>`
     : `<button class="btn-add-cart" onclick="addToCart(event,'${escHtml(p.id)}')" ${p.in_stock ? "" : "disabled"} aria-label="Afegir ${productName} al carret">
-            ${p.in_stock ? "Afegir 🛒" : "Esgotat"}
+            ${p.in_stock ? "Afegir" : "Esgotat"}
           </button>
-          <a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! Estic interessat en: " + p.name)}" class="btn-ghost btn-wa-card" target="_blank" onclick="event.stopPropagation()" aria-label="Contactar per WhatsApp">💬</a>`;
+          <a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! Estic interessat en: " + p.name)}" class="btn-ghost btn-wa-card" target="_blank" onclick="event.stopPropagation()" aria-label="Contactar per WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>`;
 
   return `
     <article class="${cardClass}" onclick="openModal('${escHtml(p.id)}')" role="listitem" aria-label="${productName}" tabindex="0" onkeydown="if(event.key==='Enter')openModal('${escHtml(p.id)}')">
@@ -1597,7 +1597,7 @@ function renderCartItems() {
   if (!el) return;
 
   if (!cart.length) {
-    el.innerHTML = `<div class="cart-empty-msg">El teu carret és buit 🛒</div>`;
+    el.innerHTML = `<div class="cart-empty-msg">El teu carret és buit</div>`;
     return;
   }
 
@@ -1616,7 +1616,7 @@ function renderCartItems() {
             <div class="cart-item-name">${escHtml(p.name)}${flavor ? " – " + escHtml(flavor) : ""}</div>
             <div class="cart-item-price">${(unitPrice * (item.qty || 1)).toFixed(2).replace(".", ",")} € × ${item.qty || 1}</div>
           </div>
-          <button class="btn-remove" onclick="removeFromCart('${escHtml(item.id)}', '${escHtml(item.flavor || "")}')" aria-label="Eliminar ${escHtml(p.name)}">🗑</button>
+          <button class="btn-remove" onclick="removeFromCart('${escHtml(item.id)}', '${escHtml(item.flavor || "")}')" aria-label="Eliminar ${escHtml(p.name)}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></button>
         </div>
       `;
     })
@@ -1814,7 +1814,7 @@ function openModal(id) {
         <img id="modal-product-img" src="${escHtml(initialImage)}" alt="${escHtml(p.name)}" onerror="this.src='https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=70'" />
       </div>
       <div class="modal-info">
-        ${p.isPack ? `<div class="modal-pack-badge">✨ Pack Recomanat</div>` : ''}
+        ${p.isPack ? `<div class="modal-pack-badge">Pack Recomanat</div>` : ''}
         <div class="modal-brand">${escHtml(p.brand || "")}</div>
         <div class="modal-name">${escHtml(p.name)}${escHtml(displayFlavor)}</div>
         ${quantity}
@@ -1824,11 +1824,11 @@ function openModal(id) {
         ${initialPrice != null ? `<div class="modal-price">${initialPrice.toFixed(2).replace(".", ",")} €</div>` : ""}
         <div class="modal-actions" style="margin-top:20px;">
           ${p.isPack
-            ? `<a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa el ${p.name}`)}" target="_blank" rel="noopener" class="modal-btn-wa" style="font-size:1rem;padding:16px;">💬 Demanar per WhatsApp</a>`
+            ? `<a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa el ${p.name}`)}" target="_blank" rel="noopener" class="modal-btn-wa" style="font-size:1rem;padding:16px;">Demanar per WhatsApp</a>`
             : `<button class="modal-btn-add" id="modal-add-btn" onclick="addToCart(event,'${escHtml(p.id)}')" ${p.in_stock ? "" : "disabled"} aria-label="Afegir al carret">
-            ${p.in_stock ? "🛒 Afegir al carret" : "Esgotat"}
+            ${p.in_stock ? "Afegir al carret" : "Esgotat"}
           </button>
-          <a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa: ${p.name}${displayFlavor}`)}" target="_blank" rel="noopener" class="modal-btn-wa">💬 Contactar per WhatsApp</a>`
+          <a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa: ${p.name}${displayFlavor}`)}" target="_blank" rel="noopener" class="modal-btn-wa">Contactar per WhatsApp</a>`
           }
         </div>
       </div>
@@ -1898,7 +1898,7 @@ function updateModalFlavor(selectEl) {
     }
     if (modalAddBtn) {
       modalAddBtn.disabled = false;
-      modalAddBtn.textContent = "🛒 Afegir al carret";
+      modalAddBtn.textContent = "Afegir al carret";
     }
   } else {
     if (modalStatus) {
