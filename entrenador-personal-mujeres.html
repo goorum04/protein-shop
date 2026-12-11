@@ -685,13 +685,13 @@
     <div class="cart-overlay" id="cart-overlay"></div>
     <aside class="cart-panel" id="cart-panel">
         <div class="cart-panel-head">
-            <h3>El teu carret</h3><button class="btn-cart-close" id="cart-close" aria-label="Tancar">✕</button>
+            <h3 data-i18n="cart_title">El teu carret</h3><button class="btn-cart-close" id="cart-close" aria-label="Tancar">✕</button>
         </div>
         <div class="cart-items-list" id="cart-items"></div>
         <div class="cart-panel-foot">
             <div class="cart-total-row"><span>Total:</span><strong id="cart-total">0,00 €</strong></div><button
                 class="btn-checkout"
-                onclick="checkout()">Finalizar compra</button>
+                onclick="checkout()" data-i18n="cart_checkout_btn">Finalitzar compra</button>
         </div>
     </aside>
     <div class="modal-overlay" id="modal-overlay">

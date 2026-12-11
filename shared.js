@@ -182,7 +182,29 @@ const translations = {
     footer_about: "Sobre nosaltres",
     footer_rights: "Tots els drets reservats",
     cart_total_label: "Total:",
-    cart_checkout_btn: "Finalizar compra",
+    cart_checkout_btn: "Finalitzar compra",
+    product_flavor_label: "Sabor:",
+    badge_promo: "Oferta en algun sabor",
+    badge_pack: "Pack",
+    modal_pack_badge: "Pack recomanat",
+    wa_order_pack: "Demanar per WhatsApp",
+    wa_ask_product: "Contactar per WhatsApp",
+    checkout_failed: "No s'ha pogut iniciar el pagament. Torna-ho a provar.",
+    faq_title_1: "Preguntes",
+    faq_title_2: "freqüents",
+    faq_sub: "Tot el que necessites saber sobre suplementació esportiva a Andorra",
+    faq_q1: "On comprar suplements esportius a Andorra?",
+    faq_a1: "NL VIP Nutrition és la botiga de suplementació esportiva de referència a Andorra. Som al <strong>Carrer Esteve Dolsa 15, Andorra la Vella</strong>. També pots contactar-nos per WhatsApp al <a href=\"https://wa.me/376645263\">+376 645 263</a> per rebre assessorament personalitzat.",
+    faq_q2: "Quines proteïnes veneu a Andorra?",
+    faq_a2: "Disposem de whey protein, proteïna de vedella (NXT Beef), proteïna vegana, hidrolitzades i més. Treballem amb marques com <strong>GN Nutrition, NXT BEEF, Dynamix i IO Genix</strong>. A la botiga tenim moltes més referències de les que apareixen a la web.",
+    faq_q3: "Feu enviaments de suplements fora d'Andorra?",
+    faq_a3: "Sí, fem enviaments de suplements esportius. Contacta'ns per <a href=\"https://wa.me/376645263\">WhatsApp</a> o a <a href=\"mailto:info@nlvipnutrition.com\">info@nlvipnutrition.com</a> per consultar disponibilitat i condicions d'enviament.",
+    faq_q4: "Oferiu assessorament nutricional esportiu?",
+    faq_a4: "Sí, oferim <strong>assessorament nutricional i esportiu completament gratuït</strong>. El nostre equip t'ajuda a triar els suplements més adequats per als teus objectius. Consulta'ns a la botiga, per WhatsApp o a la nostra secció d'<a href=\"assessoria.html\">Assessoria</a>.",
+    faq_q5: "Quins són els millors suplements per guanyar múscul?",
+    faq_a5: "Per guanyar massa muscular recomanem <strong>proteïna de qualitat</strong> (whey o proteïna de vedella), <strong>creatina monohidrat</strong> i un bon <strong>pre-workout</strong>. A NL VIP Nutrition tenim totes aquestes categories amb les millors marques del mercat.",
+    faq_q6: "Teniu els preus més econòmics en suplements a Andorra?",
+    faq_a6: "Andorra té avantatges fiscals que ens permeten oferir <strong>preus molt competitius</strong> en suplementació esportiva. Visita'ns al Carrer Esteve Dolsa 15 o escriu-nos per <a href=\"https://wa.me/376645263\">WhatsApp</a> per consultar preus.",
 
     // About page
     about_hero_title_1: "La nostra",
@@ -504,6 +526,28 @@ const translations = {
     footer_rights: "Todos los derechos reservados",
     cart_total_label: "Total:",
     cart_checkout_btn: "Finalizar compra",
+    product_flavor_label: "Sabor:",
+    badge_promo: "Oferta en algún sabor",
+    badge_pack: "Pack",
+    modal_pack_badge: "Pack recomendado",
+    wa_order_pack: "Pedir por WhatsApp",
+    wa_ask_product: "Contactar por WhatsApp",
+    checkout_failed: "No se ha podido iniciar el pago. Inténtalo de nuevo.",
+    faq_title_1: "Preguntas",
+    faq_title_2: "frecuentes",
+    faq_sub: "Todo lo que necesitas saber sobre suplementación deportiva en Andorra",
+    faq_q1: "¿Dónde comprar suplementos deportivos en Andorra?",
+    faq_a1: "NL VIP Nutrition es la tienda de suplementación deportiva de referencia en Andorra. Estamos en el <strong>Carrer Esteve Dolsa 15, Andorra la Vella</strong>. También puedes contactarnos por WhatsApp al <a href=\"https://wa.me/376645263\">+376 645 263</a> para asesoramiento personalizado.",
+    faq_q2: "¿Qué proteínas vendéis en Andorra?",
+    faq_a2: "Disponemos de whey protein, proteína de carne (NXT Beef), proteína vegana, hidrolizadas y más. Trabajamos con marcas como <strong>GN Nutrition, NXT BEEF, Dynamix e IO Genix</strong>. En tienda disponemos de muchas más referencias de las que aparecen en la web.",
+    faq_q3: "¿Hacéis envíos de suplementos fuera de Andorra?",
+    faq_a3: "Sí, realizamos envíos de suplementos deportivos. Contáctanos por <a href=\"https://wa.me/376645263\">WhatsApp</a> o a <a href=\"mailto:info@nlvipnutrition.com\">info@nlvipnutrition.com</a> para consultar disponibilidad y condiciones de envío.",
+    faq_q4: "¿Ofrecéis asesoramiento nutricional deportivo?",
+    faq_a4: "Sí, ofrecemos <strong>asesoramiento nutricional y deportivo completamente gratuito</strong>. Nuestro equipo te ayuda a elegir los suplementos más adecuados para tus objetivos. Consúltanos en tienda, por WhatsApp o en nuestra sección de <a href=\"assessoria.html\">Asesoría</a>.",
+    faq_q5: "¿Cuáles son los mejores suplementos para ganar músculo?",
+    faq_a5: "Para ganar masa muscular recomendamos <strong>proteína de calidad</strong> (whey o proteína de carne), <strong>creatina monohidratada</strong> y un buen <strong>pre-workout</strong>. En NL VIP Nutrition disponemos de todas estas categorías con las mejores marcas del mercado.",
+    faq_q6: "¿Tenéis los precios más baratos en suplementos en Andorra?",
+    faq_a6: "Andorra tiene ventajas fiscales que nos permiten ofrecer <strong>precios muy competitivos</strong> en suplementación deportiva. Visítanos en el Carrer Esteve Dolsa 15 o escríbenos por <a href=\"https://wa.me/376645263\">WhatsApp</a> para consultar precios.",
 
     // About page
     about_hero_title_1: "Nuestra",
@@ -823,7 +867,29 @@ const translations = {
     footer_about: "À propos de nous",
     footer_rights: "Tous droits réservés",
     cart_total_label: "Total:",
-    cart_checkout_btn: "Finalizar compra",
+    cart_checkout_btn: "Finaliser l'achat",
+    product_flavor_label: "Saveur :",
+    badge_promo: "Promo sur certaines saveurs",
+    badge_pack: "Pack",
+    modal_pack_badge: "Pack recommandé",
+    wa_order_pack: "Commander par WhatsApp",
+    wa_ask_product: "Contacter par WhatsApp",
+    checkout_failed: "Le paiement n'a pas pu démarrer. Veuillez réessayer.",
+    faq_title_1: "Questions",
+    faq_title_2: "fréquentes",
+    faq_sub: "Tout ce qu'il faut savoir sur la supplémentation sportive en Andorre",
+    faq_q1: "Où acheter des compléments sportifs en Andorre ?",
+    faq_a1: "NL VIP Nutrition est la boutique de référence en supplémentation sportive en Andorre. Nous sommes au <strong>Carrer Esteve Dolsa 15, Andorra la Vella</strong>. Vous pouvez aussi nous contacter par WhatsApp au <a href=\"https://wa.me/376645263\">+376 645 263</a> pour un conseil personnalisé.",
+    faq_q2: "Quelles protéines vendez-vous en Andorre ?",
+    faq_a2: "Nous proposons de la whey, de la protéine de bœuf (NXT Beef), de la protéine végane, des hydrolysats et plus encore. Nous travaillons avec des marques comme <strong>GN Nutrition, NXT BEEF, Dynamix et IO Genix</strong>. En boutique, nous avons bien plus de références que sur le site.",
+    faq_q3: "Livrez-vous des compléments hors d'Andorre ?",
+    faq_a3: "Oui, nous expédions des compléments sportifs. Contactez-nous par <a href=\"https://wa.me/376645263\">WhatsApp</a> ou à <a href=\"mailto:info@nlvipnutrition.com\">info@nlvipnutrition.com</a> pour connaître la disponibilité et les conditions de livraison.",
+    faq_q4: "Proposez-vous des conseils en nutrition sportive ?",
+    faq_a4: "Oui, nous offrons un <strong>conseil nutritionnel et sportif entièrement gratuit</strong>. Notre équipe vous aide à choisir les compléments adaptés à vos objectifs. Demandez-nous en boutique, par WhatsApp ou dans notre rubrique <a href=\"assessoria.html\">Conseil</a>.",
+    faq_q5: "Quels sont les meilleurs compléments pour prendre du muscle ?",
+    faq_a5: "Pour prendre de la masse musculaire, nous recommandons une <strong>protéine de qualité</strong> (whey ou protéine de bœuf), de la <strong>créatine monohydrate</strong> et un bon <strong>pre-workout</strong>. Chez NL VIP Nutrition, toutes ces catégories sont disponibles avec les meilleures marques du marché.",
+    faq_q6: "Avez-vous les prix les plus bas en compléments en Andorre ?",
+    faq_a6: "La fiscalité andorrane nous permet d'offrir des <strong>prix très compétitifs</strong> en supplémentation sportive. Venez nous voir au Carrer Esteve Dolsa 15 ou écrivez-nous par <a href=\"https://wa.me/376645263\">WhatsApp</a> pour connaître les prix.",
 
     // About page
     about_hero_title_1: "Notre",
@@ -1143,7 +1209,29 @@ const translations = {
     footer_about: "About us",
     footer_rights: "All rights reserved",
     cart_total_label: "Total:",
-    cart_checkout_btn: "Finalizar compra",
+    cart_checkout_btn: "Checkout",
+    product_flavor_label: "Flavour:",
+    badge_promo: "Offer on some flavours",
+    badge_pack: "Pack",
+    modal_pack_badge: "Recommended pack",
+    wa_order_pack: "Order on WhatsApp",
+    wa_ask_product: "Contact on WhatsApp",
+    checkout_failed: "Payment could not be started. Please try again.",
+    faq_title_1: "Frequently asked",
+    faq_title_2: "questions",
+    faq_sub: "Everything you need to know about sports supplements in Andorra",
+    faq_q1: "Where can I buy sports supplements in Andorra?",
+    faq_a1: "NL VIP Nutrition is the go-to sports supplement store in Andorra. Find us at <strong>Carrer Esteve Dolsa 15, Andorra la Vella</strong>. You can also reach us on WhatsApp at <a href=\"https://wa.me/376645263\">+376 645 263</a> for personalised advice.",
+    faq_q2: "Which proteins do you sell in Andorra?",
+    faq_a2: "We stock whey protein, beef protein (NXT Beef), vegan protein, hydrolysates and more, from brands such as <strong>GN Nutrition, NXT BEEF, Dynamix and IO Genix</strong>. In store we carry many more products than you see on the website.",
+    faq_q3: "Do you ship supplements outside Andorra?",
+    faq_a3: "Yes, we ship sports supplements. Contact us on <a href=\"https://wa.me/376645263\">WhatsApp</a> or at <a href=\"mailto:info@nlvipnutrition.com\">info@nlvipnutrition.com</a> to check availability and shipping conditions.",
+    faq_q4: "Do you offer sports nutrition advice?",
+    faq_a4: "Yes, we offer <strong>completely free nutrition and training advice</strong>. Our team helps you choose the right supplements for your goals. Ask us in store, on WhatsApp or in our <a href=\"assessoria.html\">Coaching</a> section.",
+    faq_q5: "What are the best supplements for building muscle?",
+    faq_a5: "To build muscle we recommend <strong>quality protein</strong> (whey or beef protein), <strong>creatine monohydrate</strong> and a good <strong>pre-workout</strong>. NL VIP Nutrition carries all of these from the best brands on the market.",
+    faq_q6: "Do you have the lowest supplement prices in Andorra?",
+    faq_a6: "Andorra's tax advantages let us offer <strong>very competitive prices</strong> on sports supplements. Visit us at Carrer Esteve Dolsa 15 or message us on <a href=\"https://wa.me/376645263\">WhatsApp</a> for prices.",
 
     // About page
     about_hero_title_1: "Our",
@@ -1332,6 +1420,9 @@ function updatePageTranslations() {
   if (langSelect) langSelect.value = currentLang;
 
   window.dispatchEvent(new CustomEvent("languageChanged"));
+  // Les targetes de producte es construeixen amb JS: cal repintar-les en el nou idioma
+  if (typeof window.renderProducts === "function") window.renderProducts();
+  if (typeof window.renderHome === "function") window.renderHome();
 }
 
 // ===== CART =====
@@ -1459,24 +1550,24 @@ function renderCard(p) {
     Math.max(...variantPrices) - Math.min(...variantPrices) > 0.001;
   const displayPrice = hasPriceVariance ? Math.max(...variantPrices) : p.price;
   const priceStr = displayPrice != null ? `${displayPrice.toFixed(2).replace(".", ",")} €` : "";
-  const promoBadge = hasPriceVariance ? `<span class="badge-promo">Oferta en algun sabor</span>` : "";
+  const promoBadge = hasPriceVariance ? `<span class="badge-promo">${t("badge_promo")}</span>` : "";
 
   const flavorText = hasFlavors
-    ? `<div class="product-flavor" style="color:var(--text-2);font-size:0.85rem;">${p.allFlavors.length} sabors disponibles</div>`
+    ? `<div class="product-flavor" style="color:var(--text-2);font-size:0.85rem;">${p.allFlavors.length} ${t("product_flavors")}</div>`
     : p.flavor
-      ? `<div class="product-flavor">Sabor: ${escHtml(p.flavor)}</div>`
+      ? `<div class="product-flavor">${t("product_flavor_label")} ${escHtml(p.flavor)}</div>`
       : "";
 
   const productName = hasFlavors
     ? escHtml(p.name)
     : `${escHtml(p.name)}${p.flavor ? " – " + escHtml(p.flavor) : ""}`;
 
-  const packBadge = p.isPack ? `<span class="badge-pack">Pack</span>` : '';
+  const packBadge = p.isPack ? `<span class="badge-pack">${t("badge_pack")}</span>` : '';
   const cardClass = p.isPack ? 'product-card is-pack' : 'product-card';
   const cardFooter = p.isPack
     ? `<a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! M'interessa el " + p.name)}" class="btn-wa-full" target="_blank" onclick="event.stopPropagation()" aria-label="Demanar ${productName} per WhatsApp">Demanar per WhatsApp</a>`
     : `<button class="btn-add-cart" onclick="addToCart(event,'${escHtml(p.id)}')" ${p.in_stock ? "" : "disabled"} aria-label="Afegir ${productName} al carret">
-            ${p.in_stock ? "Afegir" : "Esgotat"}
+            ${p.in_stock ? t("product_add") : t("product_out_stock")}
           </button>
           <a href="https://wa.me/376645263?text=${encodeURIComponent("Hola! Estic interessat en: " + p.name)}" class="btn-ghost btn-wa-card" target="_blank" onclick="event.stopPropagation()" aria-label="Contactar per WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>`;
 
@@ -1597,7 +1688,7 @@ function renderCartItems() {
   if (!el) return;
 
   if (!cart.length) {
-    el.innerHTML = `<div class="cart-empty-msg">El teu carret és buit</div>`;
+    el.innerHTML = `<div class="cart-empty-msg">${t("cart_empty")}</div>`;
     return;
   }
 
@@ -1719,11 +1810,11 @@ async function checkoutShopify() {
       return;
     } else {
       console.error("Cart error:", data?.cartCreate?.userErrors);
-      alert("Error al procesar el pago. Inténtalo de nuevo.");
+      alert(t("checkout_failed"));
     }
   } catch (e) {
     console.error("Cart error:", e);
-    alert("Error al procesar el pago. Inténtalo de nuevo.");
+    alert(t("checkout_failed"));
   }
 
   if (checkoutBtn) {
@@ -1785,21 +1876,21 @@ function openModal(id) {
   const flavorSelector = hasFlavors
     ? `
       <div class="modal-flavor" style="margin-top:12px;">
-        <label style="color:var(--text-2);font-size:0.85rem;display:block;margin-bottom:6px;">Sabor:</label>
+        <label style="color:var(--text-2);font-size:0.85rem;display:block;margin-bottom:6px;">${t("product_flavor_label")}</label>
         <select id="modal-flavor-select" onchange="updateModalFlavor(this)" style="width:100%;padding:10px 14px;background:var(--bg-2);color:var(--white);border:1px solid var(--border);border-radius:8px;font-size:0.9rem;cursor:pointer;">
           ${p.allFlavors
             .map((f, idx) => {
               const variant = p.variants?.[idx];
               const disabled = variant && !variant.in_stock ? "disabled" : "";
               const selected = p.defaultFlavor === f ? "selected" : "";
-              return `<option value="${idx}" ${selected} ${disabled}>${escHtml(f)}${disabled ? " (Esgotat)" : ""}</option>`;
+              return `<option value="${idx}" ${selected} ${disabled}>${escHtml(f)}${disabled ? " (" + t("product_out_stock") + ")" : ""}</option>`;
             })
             .join("")}
         </select>
       </div>
     `
     : p.flavor
-      ? `<div class="modal-flavor">Sabor: <strong>${escHtml(p.flavor)}</strong></div>`
+      ? `<div class="modal-flavor">${t("product_flavor_label")} <strong>${escHtml(p.flavor)}</strong></div>`
       : "";
 
   const currentFlavor = p.defaultFlavor || p.flavor;
@@ -1814,21 +1905,21 @@ function openModal(id) {
         <img id="modal-product-img" src="${escHtml(initialImage)}" alt="${escHtml(p.name)}" onerror="this.src='https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=70'" />
       </div>
       <div class="modal-info">
-        ${p.isPack ? `<div class="modal-pack-badge">Pack Recomanat</div>` : ''}
+        ${p.isPack ? `<div class="modal-pack-badge">${t("modal_pack_badge")}</div>` : ''}
         <div class="modal-brand">${escHtml(p.brand || "")}</div>
         <div class="modal-name">${escHtml(p.name)}${escHtml(displayFlavor)}</div>
         ${quantity}
         ${flavorSelector}
-        <span class="modal-status ${statusClass}">${p.in_stock ? "✓ En estoc" : "Esgotat"}</span>
+        <span class="modal-status ${statusClass}">${p.in_stock ? "✓ " + t("product_in_stock") : t("product_out_stock")}</span>
         <div class="modal-desc" style="margin-top:10px;">${escHtml(p.description || "")}</div>
         ${initialPrice != null ? `<div class="modal-price">${initialPrice.toFixed(2).replace(".", ",")} €</div>` : ""}
         <div class="modal-actions" style="margin-top:20px;">
           ${p.isPack
-            ? `<a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa el ${p.name}`)}" target="_blank" rel="noopener" class="modal-btn-wa" style="font-size:1rem;padding:16px;">Demanar per WhatsApp</a>`
+            ? `<a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa el ${p.name}`)}" target="_blank" rel="noopener" class="modal-btn-wa" style="font-size:1rem;padding:16px;">${t("wa_order_pack")}</a>`
             : `<button class="modal-btn-add" id="modal-add-btn" onclick="addToCart(event,'${escHtml(p.id)}')" ${p.in_stock ? "" : "disabled"} aria-label="Afegir al carret">
-            ${p.in_stock ? "Afegir al carret" : "Esgotat"}
+            ${p.in_stock ? t("modal_add_cart") : t("product_out_stock")}
           </button>
-          <a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa: ${p.name}${displayFlavor}`)}" target="_blank" rel="noopener" class="modal-btn-wa">Contactar per WhatsApp</a>`
+          <a href="https://wa.me/376645263?text=${encodeURIComponent(`Hola! M'interessa: ${p.name}${displayFlavor}`)}" target="_blank" rel="noopener" class="modal-btn-wa">${t("wa_ask_product")}</a>`
           }
         </div>
       </div>
@@ -1893,21 +1984,21 @@ function updateModalFlavor(selectEl) {
 
   if (variant.in_stock) {
     if (modalStatus) {
-      modalStatus.textContent = "✓ En estoc";
+      modalStatus.textContent = "✓ " + t("product_in_stock");
       modalStatus.className = "modal-status status-in";
     }
     if (modalAddBtn) {
       modalAddBtn.disabled = false;
-      modalAddBtn.textContent = "Afegir al carret";
+      modalAddBtn.textContent = t("modal_add_cart");
     }
   } else {
     if (modalStatus) {
-      modalStatus.textContent = "Esgotat";
+      modalStatus.textContent = t("product_out_stock");
       modalStatus.className = "modal-status status-out";
     }
     if (modalAddBtn) {
       modalAddBtn.disabled = true;
-      modalAddBtn.textContent = "Esgotat";
+      modalAddBtn.textContent = t("product_out_stock");
     }
   }
 }
@@ -1978,8 +2069,8 @@ function initGlobalSearch() {
           dropdown.innerHTML = results.map(p => {
             const price = p.price != null ? `${p.price.toFixed(2).replace('.', ',')} €` : '';
             const statusDot = p.in_stock
-              ? `<span style="color:var(--green);font-size:0.75rem;">● En estoc</span>`
-              : `<span style="color:var(--text-3);font-size:0.75rem;">● Esgotat</span>`;
+              ? `<span style="color:var(--green);font-size:0.75rem;">● ${t("product_in_stock")}</span>`
+              : `<span style="color:var(--text-3);font-size:0.75rem;">● ${t("product_out_stock")}</span>`;
             return `<div class="search-result-item" data-id="${escHtml(p.id)}" data-name="${escHtml(p.name)}">
               <img src="${escHtml(p.image)}" alt="" onerror="this.src='https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=60&q=60'" />
               <div class="search-result-info">
