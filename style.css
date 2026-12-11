@@ -10,29 +10,29 @@
 :root {
   --blue: #0057FF;
   --blue-mid: #2979FF;
-  --blue-light: #36AAFF;
-  --blue-glow: rgba(0, 87, 255, 0.35);
+  --blue-light: #6ea8ff;
+  --blue-glow: rgba(0, 87, 255, 0.18);
   --blue-subtle: rgba(0, 87, 255, 0.08);
-  --black: #000000;
-  --black-2: #050510;
-  --black-3: #0a0a1a;
-  --surface: #0f0f22;
-  --surface-2: #161630;
-  --surface-3: #1e1e42;
+  --black: #0a0c12;
+  --black-2: #0d1019;
+  --black-3: #10141d;
+  --surface: #141925;
+  --surface-2: #1a2030;
+  --surface-3: #212a3d;
   --glass: rgba(255, 255, 255, 0.04);
   --glass-border: rgba(255, 255, 255, 0.08);
-  --white: #ffffff;
-  --text: #ffffff;
-  --text-2: #b0bedd;
-  --text-3: #5a6a8a;
-  --border: rgba(0, 87, 255, 0.18);
-  --border-2: rgba(0, 87, 255, 0.08);
+  --white: #f3f5f9;
+  --text: #e8ecf3;
+  --text-2: #aab4c8;
+  --text-3: #6f7a92;
+  --border: rgba(255, 255, 255, 0.10);
+  --border-2: rgba(255, 255, 255, 0.06);
   --green: #25D366;
   --red: #ef4444;
   --img-bg: transparent;
-  --grad: linear-gradient(135deg, #0057FF 0%, #2979FF 60%, #36AAFF 100%);
-  --grad-text: linear-gradient(135deg, #2979FF, #36AAFF, #00C8FF);
-  --shadow-blue: 0 8px 32px rgba(0, 87, 255, 0.35);
+  --grad: linear-gradient(135deg, #1f5eff 0%, #2f6fff 60%, #4a86ff 100%);
+  --grad-text: linear-gradient(135deg, #5b8dff, #7fb0ff, #a9cbff);
+  --shadow-blue: 0 8px 24px rgba(0, 0, 0, 0.45);
   --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.5);
   --r: 18px;
   --r-sm: 12px;
@@ -546,17 +546,20 @@ body::before {
   left: 0;
   right: 0;
   z-index: 490;
-  background: var(--blue);
-  color: #fff;
-  font-size: 0.8rem;
-  font-weight: 600;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 0.78rem;
+  font-weight: 500;
   text-align: center;
-  padding: 7px 16px;
+  padding: 8px 16px;
   letter-spacing: 0.01em;
+  border-bottom: 1px solid var(--border-2);
 }
 
 .top-strip a {
+  color: var(--white);
   text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ===== PAGE WRAPPER ===== */
@@ -619,7 +622,7 @@ body::before {
   font-size: 0.95rem;
   font-weight: 700;
   transition: all var(--t) var(--ease);
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
 .btn-wa:hover {
@@ -789,8 +792,9 @@ body::before {
   height: 200px;
   width: 200px;
   margin: 20px auto 0;
-  border-radius: 50%;
-  background: radial-gradient(circle, #ffffff 60%, #f0f0f0 100%);
+  border-radius: 18px;
+  background: #eef1f6;
+  padding: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -808,8 +812,7 @@ body::before {
 }
 
 .product-card:hover .product-img img {
-  transform: scale(1.12) rotate(2deg);
-  filter: brightness(1.05);
+  transform: scale(1.05);
 }
 
 .product-status {
@@ -1342,7 +1345,7 @@ body::before {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 28px rgba(37, 211, 102, 0.45);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
   transition: all 0.3s var(--ease);
   overflow: hidden;
   color: #fff;
@@ -1471,9 +1474,10 @@ body::before {
 }
 
 .footer-contact-icon {
-  font-size: 1.1rem;
+  display: inline-flex;
   flex-shrink: 0;
-  margin-top: 1px;
+  margin-top: 2px;
+  color: var(--blue-light);
 }
 
 .footer-contact-item p {
@@ -2202,13 +2206,12 @@ min-width: 0;
   border: none;
   cursor: pointer;
   transition: all var(--t) var(--ease);
-  box-shadow: 0 4px 16px rgba(0, 87, 255, 0.3);
   white-space: nowrap;
 }
 
 .btn-add-cart:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0, 87, 255, 0.45);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
 
 .btn-add-cart:disabled {
@@ -2755,3 +2758,127 @@ min-width: 0;
 / *   F o r c e   r e d e p l o y   2 0 2 6 - 0 3 - 2 6   * / 
  
  
+/* ===== PREMIUM PASS ===== */
+.badge-promo {
+  background: #c62828;
+  box-shadow: none;
+}
+.btn-primary {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== LIGHT "SHOP" THEME (body.theme-light) =====
+   Botiga en tons crema; la navegació, el peu, el carret i el modal es mantenen foscos. */
+body.theme-light {
+  --black: #f6f3ee;
+  --black-2: #f1ede6;
+  --black-3: #ebe6dd;
+  --surface: #ffffff;
+  --surface-2: #f9f7f3;
+  --surface-3: #f1ede6;
+  --glass: rgba(20, 22, 30, 0.03);
+  --glass-border: rgba(20, 22, 30, 0.08);
+  --white: #15171c;
+  --text: #1b1e25;
+  --text-2: #4b5160;
+  --text-3: #7a8191;
+  --border: rgba(20, 22, 30, 0.12);
+  --border-2: rgba(20, 22, 30, 0.08);
+  --blue: #1a4fe0;
+  --blue-mid: #2f6fff;
+  --blue-light: #1d55e6;
+  --blue-subtle: rgba(26, 79, 224, 0.07);
+  --blue-glow: rgba(26, 79, 224, 0.15);
+  --grad: linear-gradient(135deg, #1a4fe0 0%, #2f6fff 100%);
+  --grad-text: linear-gradient(135deg, #1a4fe0, #3b7bff);
+  --shadow-card: 0 6px 24px rgba(20, 22, 30, 0.08);
+  --shadow-blue: 0 8px 20px rgba(26, 79, 224, 0.18);
+  background: #f6f3ee;
+  color: var(--text);
+}
+
+/* El marc (navegació, franja, peu, carret, modal, cercador) es queda fosc */
+body.theme-light .navbar,
+body.theme-light .top-strip,
+body.theme-light .page-hero,
+body.theme-light .footer,
+body.theme-light .cart-panel,
+body.theme-light .modal-box,
+body.theme-light .search-results-dropdown,
+body.theme-light .mobile-search-bar {
+  --black: #0a0c12; --black-2: #0d1019; --black-3: #10141d; --surface: #141925; --surface-2: #1a2030; --surface-3: #212a3d;
+  --glass: rgba(255, 255, 255, 0.04); --glass-border: rgba(255, 255, 255, 0.08);
+  --white: #f3f5f9; --text: #e8ecf3; --text-2: #aab4c8; --text-3: #6f7a92;
+  --border: rgba(255, 255, 255, 0.10); --border-2: rgba(255, 255, 255, 0.06);
+  --blue: #0057FF; --blue-mid: #2979FF; --blue-light: #6ea8ff; --blue-subtle: rgba(0, 87, 255, 0.08); --blue-glow: rgba(0, 87, 255, 0.18);
+  --grad: linear-gradient(135deg, #1f5eff 0%, #2f6fff 60%, #4a86ff 100%); --grad-text: linear-gradient(135deg, #5b8dff, #7fb0ff, #a9cbff);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.5);
+  color: var(--text);
+}
+body.theme-light .navbar,
+body.theme-light .navbar.scrolled {
+  background: rgba(10, 12, 18, 0.97);
+}
+
+/* Targetes blanques sobre crema: les fotos de producte (fons blanc) s'integren soles */
+body.theme-light .product-card {
+  background: #ffffff;
+  border-color: var(--border-2);
+  box-shadow: var(--shadow-card);
+}
+body.theme-light .product-img {
+  background: #ffffff;
+  padding: 16px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border-radius: var(--r) var(--r) 0 0;
+  border-bottom: 1px solid var(--border-2);
+}
+body.theme-light .cat-card {
+  background: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+body.theme-light .cat-img-wrap {
+  background: #ffffff;
+  border: none;
+}
+body.theme-light .brands-tape {
+  background: #ffffff;
+  position: relative;
+  z-index: 2;
+}
+body.theme-light .page-hero {
+  background: linear-gradient(135deg, #0d1019 0%, #141925 100%);
+}
+body.theme-light .btn-ghost {
+  color: var(--white);
+  border-color: var(--border);
+}
+body.theme-light .btn-ghost:hover {
+  background: rgba(20, 22, 30, 0.05);
+}
+body.theme-light .btn-wa-card {
+  background: rgba(37, 211, 102, 0.14);
+  color: #15803d;
+}
+body.theme-light .notice-wa {
+  background: rgba(37, 211, 102, 0.10);
+}
+body.theme-light .section-tag {
+  background: rgba(26, 79, 224, 0.07);
+}
+body.theme-light .wa-cta-section {
+  background: #ffffff;
+}
+body.theme-light details summary {
+  color: var(--white);
+}
+
+/* Les seccions de la botiga clara pinten per sobre del resplendor del hero */
+body.theme-light main > section:not(.hero-split),
+body.theme-light main > div:not(.hero-split) {
+  position: relative;
+  z-index: 1;
+  background-color: var(--black);
+}
